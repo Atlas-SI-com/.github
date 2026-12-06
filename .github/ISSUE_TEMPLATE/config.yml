@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Atlas-SI Website
+    url: https://atlas-si.com
+    about: Learn about the Atlas-SI technology and innovation ecosystem.
+  - name: Security Vulnerability
+    url: https://github.com/Atlas-SI-com/.github/blob/main/SECURITY.md
+    about: Please read the private vulnerability reporting policy before disclosing a security issue.
